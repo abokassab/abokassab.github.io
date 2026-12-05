@@ -2,7 +2,8 @@ backend:
   name: github
   repo: abokassab/abokassab.github.io
   branch: main
-  auth_methods: [token]
+  base_url: https://abokassab-panel-auth.netlify.app/.netlify/functions
+  auth_methods: [oauth]
 locale: ar
 site_url: https://abokassab.github.io/
 display_url: https://abokassab.github.io/
